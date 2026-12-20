@@ -14,7 +14,18 @@
 <div class="steps-wrap"><div class="step-labels"><span>KICK</span><span>SNARE</span><span>CLAP</span><span>HI-HAT</span></div><div id="grid" class="grid" aria-label="16 step drum sequencer"></div></div>
 <div class="panel-foot"><span>16 steps · 1 bar</span><button id="clearBtn" class="text-btn">Clear pattern</button></div>
 </section>
+<section class="panel daw-panel">
+<div class="panel-head"><div><p class="eyebrow">02 / MUSIC PRODUCTION</p><h2>DAW workspace</h2></div></div>
+<nav class="daw-tabs"><button class="active" data-daw-tab="pianoView">Piano Roll</button><button data-daw-tab="playlistView">Playlist</button></nav>
+<div id="pianoView" class="daw-view">
+<div class="daw-toolbar"><span class="muted">Tap cells to add notes · Double-tap a row cell to preview its pitch</span><div><button id="previewNotes" class="play">▶ Preview</button><button id="clearNotes">Clear</button></div></div>
+<div class="piano-scroll"><div id="pianoGrid" class="piano-grid"></div></div>
+</div>
+<div id="playlistView" class="daw-view" hidden>
+<p class="muted">Build an arrangement by switching clips on or off across 8 bars.</p><div id="playlistGrid" class="playlist-grid"></div>
+</div>
+</section>
 <section class="panel project-panel"><div><p class="eyebrow">02 / PROJECT</p><h2>My first beat</h2><p class="muted">Autosave keeps your latest pattern on this device.</p></div><div class="project-actions"><button id="exportBtn">Export project</button><label class="import">Import project<input id="importFile" type="file" accept=".json,application/json"></label></div></section>
-<footer>YOU STUDIO <span>OFFLINE FIRST · VERSION 0.1</span></footer>
-</main><script src="app.js"></script>
+<footer>YOU STUDIO <span>OFFLINE FIRST · EARLY BUILD 0.2</span></footer>
+</main><script src="app.js"></script><script src="daw.js"></script>
 </body></html>
