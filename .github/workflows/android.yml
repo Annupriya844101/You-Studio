@@ -16,7 +16,7 @@ jobs:
       - name: Prepare offline web assets
         run: |
           mkdir -p app/src/main/assets/web
-          cp index.html styles.css app.js manifest.webmanifest sw.js app/src/main/assets/web/
+          cp index.html styles.css app.js daw.js manifest.webmanifest sw.js app/src/main/assets/web/
       - name: Build debug APK
         run: gradle assembleDebug
       - name: Upload APK
